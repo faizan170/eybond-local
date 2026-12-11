@@ -31,35 +31,17 @@ collector firmware. Keep a known way to restore the vendor setup before trying.
 
 ## Install
 
-Requires Python 3.11 or newer. Clone the repository and create a virtual
-environment:
+Requires Python 3.11 or newer. Install the package from PyPI:
 
 ```bash
-git clone https://github.com/faizan170/eybond-local.git
-cd eybond-local
-python -m venv .venv
-```
-
-Activate it on Windows PowerShell:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-On macOS or Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-Then install the package:
-
-```bash
-python -m pip install .
+python -m pip install eybond-local
 ```
 
 The core package has no third-party runtime dependencies. For the optional
-HTTP and MQTT examples, use `python -m pip install ".[examples]"` instead.
+HTTP and MQTT examples, install `eybond-local[examples]` instead.
+
+To develop from a clone, create and activate a virtual environment, then run
+`python -m pip install -e ".[test]"` from the repository directory.
 
 ## Command line
 
@@ -124,7 +106,7 @@ async def main():
 asyncio.run(main())
 ```
 
-See [`examples/`](examples/) for complete one-shot, continuous, CSV, localhost
+See [`examples/`](https://github.com/faizan170/eybond-local/tree/main/examples) for complete one-shot, continuous, CSV, localhost
 HTTP, and MQTT examples. Run only one example at a time against a collector.
 The HTTP example is a minimal development example, bound to localhost; add
 authentication and an appropriate production server before exposing an API.
@@ -152,4 +134,4 @@ python -m pytest
 ```
 
 Protocol code is adapted from [ha-dessmonitor](https://github.com/andreas-glaser/ha-dessmonitor).
-See [THIRD_PARTY.md](THIRD_PARTY.md) and [LICENSE](LICENSE).
+See [THIRD_PARTY.md](https://github.com/faizan170/eybond-local/blob/main/THIRD_PARTY.md) and [LICENSE](https://github.com/faizan170/eybond-local/blob/main/LICENSE).
