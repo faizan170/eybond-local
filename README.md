@@ -31,13 +31,28 @@ collector firmware. Keep a known way to restore the vendor setup before trying.
 
 ## Install
 
-Requires Python 3.11 or newer. From a checkout of this repository:
+Requires Python 3.11 or newer. Clone the repository and create a virtual
+environment:
 
 ```bash
+git clone https://github.com/faizan170/eybond-local.git
+cd eybond-local
 python -m venv .venv
 ```
 
-Activate the environment, then install the package:
+Activate it on Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+On macOS or Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Then install the package:
 
 ```bash
 python -m pip install .
